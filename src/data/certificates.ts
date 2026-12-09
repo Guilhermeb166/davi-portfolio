@@ -14,22 +14,10 @@ export const certificates: Certificate[] = [
     file: "/certificados/marketing-digital.pdf",
   },
   {
-    title: "Assistente Administrativo",
-    institution: "Azara Treinamentos",
-    hours: 60,
-    file: "/certificados/assistente-administrativo.pdf",
-  },
-  {
     title: "Informática",
     institution: "Azara Treinamentos",
     hours: 100,
     file: "/certificados/informatica.pdf",
-  },
-  {
-    title: "Educação Financeira",
-    institution: "Escola de Pessoas",
-    hours: 7,
-    file: "/certificados/educacao-financeira.pdf",
   },
   {
     title: "Inteligência Artificial",
